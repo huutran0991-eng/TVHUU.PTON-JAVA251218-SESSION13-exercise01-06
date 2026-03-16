@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. 配列の生成
+        let length = Math.floor(Math.random() * 11) + 10; //１１を表示なんだけど、math.random() 0~1未満＝＝＞　０〜１０.９９＝１０要数
+        let arr = [];                                     // Math.random() に11を乗じても、元の関数の 『特性（とくせい）』 は保持されます。
+        for (let i = 0; i < length; i++) {
+            arr.push(Math.floor(Math.random() * 100));
+        }
+        // 2. 変数の初期化
+        let oddSum = 0;
+        let evenSum = 0;
+        // 3. 反復処理と条件分岐
+        for (let num of arr) { // 「for...of」を使うとスッキリ書けるぞ！
+            if (num % 2 !== 0) {
+                oddSum += num; // 奇数なら加算
+            } else {
+                evenSum += num; // 偶数なら加算
+            }
+        }
+
+        // 4. 結果の出力
+        alert(`Mảng được tạo thành: ${arr}\ntổng số lẻ: ${oddSum}\ntổng số chẵn: ${evenSum}`);
+
+
+    </script>
+
+</body>
+
+</html>

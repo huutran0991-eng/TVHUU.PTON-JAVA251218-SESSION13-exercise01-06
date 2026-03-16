@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr =[];
+        let length = Math.floor(Math.random() * 11) + 10;//必ず 10 流れ：[0+10] [1+10] [2+10] [3+10] [4+10] [5+10] [6+10] [7+10] [8+10] [9+10] [10+10]
+        for(let i =0 ; i < length; i++){
+            arr.push(Math.floor(Math.random() * 10 ) ) + 1; //1 ~ 10の数字を入れて
+        }   
+        let k = Number(prompt("please input number"));
+        let count = 0;
+        for(let num of arr) {
+            if(num === k) {
+                count++; //k同じ価値を見つけつら、カウントを１増やす
+            }
+        }
+        alert(`Mảng: ${arr}\nchữ số ${k} đã ${count} lần xuất hiện `);
+        
+        
+
+    </script>
+</body>
+</html>
